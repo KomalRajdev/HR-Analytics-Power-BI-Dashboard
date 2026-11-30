@@ -19,6 +19,8 @@ This project is created using Microsoft Power BI to analyze HR data and understa
 
 ## Dashboard Preview
 
+Markdown
+
 ![HR Analytics Dashboard](HR-Analytics-Dashboard.png)
 
 ## Project Objective
