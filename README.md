@@ -18,8 +18,7 @@ This project is created using Microsoft Power BI to analyze HR data and understa
 - Data Visualization
 
 ## Dashboard Preview
-
-![HR Analytics Dashboard](HR-Analytics-Dashboard.png)
+![HR Analytics Dashboard](HR%20Analytics%20Dashboard.png)
 
 ## Project Objective
 The objective of this project is to analyze employee data and identify important HR trends through interactive visualizations.
